@@ -21,3 +21,8 @@ Tracker布朗轨迹.csv 是本机 Tracker 6.3.5 工程导出的 7,577 个真实�
 扩散系数和玻尔兹曼常量（报告第 6–7 页）
 “数据与图/扩散系数与玻尔兹曼常量.csv”逐滴列出像素标尺、去平均位移后的扩散系数及段间 SD、断电沉降速度、半径、热能和玻尔兹曼常量。四段重复录像等权。主结果使用含浮力和滑移修正的列 r_slip_um、kBT_slip_J、kB_slip_J_K。1.6 mm 竖直距离约对应 672 px；横纵成像等倍率、25 °C 和讲义参数均为换算条件。
 运行“数据与图/复算联合实验.py”可从两份 Tracker 坐标表重算结果。取得独立的横向标尺或当天温度后，可向脚本中的 oil_drop_physics() 传入 x_um_per_px 或 temperature_K 等参数。图 6 的重画还需要 PyAV 及归位的油滴 1 自由下落原片。
+
+同课程实验方法参考
+2024 年同题小组报告　https://github.com/Nahuyiur/PHY104B-Experiments-of-Fundamental-Physics/tree/main/Major%20Experiment%28Brownian%20Motion%20of%20Oil%20Droplets%29
+2025 年同题实验材料　https://github.com/dark-but-spark/PHY104BExperiments-of-Fundamental-Physics
+2026 年春同题小组报告　https://github.com/Joyme-001/SUSTech_PHY104B_Brownian-motion-research
