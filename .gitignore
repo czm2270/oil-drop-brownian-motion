@@ -1,0 +1,10 @@
+*.mov
+*.MOV
+*.7z
+*.zip
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/

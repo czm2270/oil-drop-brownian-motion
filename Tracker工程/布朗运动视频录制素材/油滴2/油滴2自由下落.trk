@@ -1,0 +1,1126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object class="org.opensourcephysics.cabrillo.tracker.TrackerPanel">
+    <property name="width" type="double">1280.0</property>
+    <property name="height" type="double">960.0</property>
+    <property name="magnification" type="double">-1.0</property>
+    <property name="hide_description" type="boolean">true</property>
+    <property name="description" type="string">标记为同一油滴的中心。坐标原点为本段第一个有效标记，x 向右、y 向上，长度单位为像素。</property>
+    <property name="videoclip" type="object">
+        <object class="org.opensourcephysics.media.core.VideoClip">
+            <property name="video" type="object">
+                <object class="org.opensourcephysics.media.xuggle.XuggleVideo">
+                    <property name="path" type="string">油滴2自由下落.mov</property>
+                </object>
+            </property>
+            <property name="video_framecount" type="int">389</property>
+            <property name="startframe" type="int">0</property>
+            <property name="stepsize" type="int">1</property>
+            <property name="stepcount" type="int">389</property>
+            <property name="starttime" type="double">0.0</property>
+            <property name="readout" type="string">frame</property>
+            <property name="playallsteps" type="boolean">true</property>
+        </object>
+    </property>
+    <property name="clipcontrol" type="object">
+        <object class="org.opensourcephysics.media.core.StepperClipControl">
+            <property name="rate" type="double">1.0</property>
+            <property name="delta_t" type="double">100.0</property>
+            <property name="frame" type="int">70</property>
+        </object>
+    </property>
+    <property name="coords" type="object">
+        <object class="org.opensourcephysics.media.core.ImageCoordSystem">
+            <property name="fixedorigin" type="boolean">true</property>
+            <property name="fixedangle" type="boolean">true</property>
+            <property name="fixedscale" type="boolean">true</property>
+            <property name="locked" type="boolean">false</property>
+            <property name="framedata" type="array" class="[Lorg.opensourcephysics.media.core.ImageCoordSystem$FrameData;">
+                <property name="[0]" type="object">
+                    <object class="org.opensourcephysics.media.core.ImageCoordSystem$FrameData">
+                        <property name="xorigin" type="double">604.6069644039691</property>
+                        <property name="yorigin" type="double">160.02434048805983</property>
+                        <property name="angle" type="double">0.0</property>
+                        <property name="xscale" type="double">1.0</property>
+                        <property name="yscale" type="double">1.0</property>
+                    </object>
+                </property>
+            </property>
+        </object>
+    </property>
+    <property name="length_unit" type="string">px</property>
+    <property name="mass_unit" type="string">kg</property>
+    <property name="units_visible" type="boolean">true</property>
+    <property name="tracks" type="collection" class="java.util.ArrayList">
+        <property name="item" type="object">
+            <object class="org.opensourcephysics.cabrillo.tracker.CoordAxes">
+                <property name="name" type="string">坐标轴</property>
+                <property name="visible" type="boolean">false</property>
+            </object>
+        </property>
+        <property name="item" type="object">
+            <object class="org.opensourcephysics.cabrillo.tracker.PointMass">
+                <property name="mass" type="double">1.0</property>
+                <property name="name" type="string">油滴 2</property>
+                <property name="color" type="object">
+                    <object class="java.awt.Color">
+                        <property name="red" type="int">0</property>
+                        <property name="green" type="int">223</property>
+                        <property name="blue" type="int">196</property>
+                        <property name="alpha" type="int">255</property>
+                    </object>
+                </property>
+                <property name="footprint" type="string">Footprint.Diamond</property>
+                <property name="visible" type="boolean">true</property>
+                <property name="trail" type="boolean">true</property>
+                <property name="framedata" type="array" class="[Lorg.opensourcephysics.cabrillo.tracker.PointMass$FrameData;">
+                    <property name="[70]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.6069644039691</property>
+                            <property name="y" type="double">160.02434048805983</property>
+                        </object>
+                    </property>
+                    <property name="[71]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.6069644039691</property>
+                            <property name="y" type="double">160.02434048805983</property>
+                        </object>
+                    </property>
+                    <property name="[72]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.2434318724344</property>
+                            <property name="y" type="double">164.01583709481494</property>
+                        </object>
+                    </property>
+                    <property name="[73]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.0547875914398</property>
+                            <property name="y" type="double">166.58703044102512</property>
+                        </object>
+                    </property>
+                    <property name="[74]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.4868453862116</property>
+                            <property name="y" type="double">170.4425085703806</property>
+                        </object>
+                    </property>
+                    <property name="[75]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.3287695167096</property>
+                            <property name="y" type="double">172.99500459251183</property>
+                        </object>
+                    </property>
+                    <property name="[76]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.3287695167096</property>
+                            <property name="y" type="double">172.99500459251183</property>
+                        </object>
+                    </property>
+                    <property name="[77]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.8959351725509</property>
+                            <property name="y" type="double">176.61094511853108</property>
+                        </object>
+                    </property>
+                    <property name="[78]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.0841592516847</property>
+                            <property name="y" type="double">180.7007517966509</property>
+                        </object>
+                    </property>
+                    <property name="[79]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.0189660314883</property>
+                            <property name="y" type="double">184.4631829575748</property>
+                        </object>
+                    </property>
+                    <property name="[80]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.4758682952738</property>
+                            <property name="y" type="double">186.35792887457427</property>
+                        </object>
+                    </property>
+                    <property name="[81]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.4758682952738</property>
+                            <property name="y" type="double">186.35792887457427</property>
+                        </object>
+                    </property>
+                    <property name="[82]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.851130543962</property>
+                            <property name="y" type="double">189.15052528411715</property>
+                        </object>
+                    </property>
+                    <property name="[83]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">602.1021969378384</property>
+                            <property name="y" type="double">192.1255353529007</property>
+                        </object>
+                    </property>
+                    <property name="[84]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.4901878642805</property>
+                            <property name="y" type="double">193.75636588616854</property>
+                        </object>
+                    </property>
+                    <property name="[85]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.507892585329</property>
+                            <property name="y" type="double">197.14635508942598</property>
+                        </object>
+                    </property>
+                    <property name="[86]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.507892585329</property>
+                            <property name="y" type="double">197.14635508942598</property>
+                        </object>
+                    </property>
+                    <property name="[87]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.5150142523252</property>
+                            <property name="y" type="double">200.1239585905347</property>
+                        </object>
+                    </property>
+                    <property name="[88]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">603.5012186706456</property>
+                            <property name="y" type="double">203.05412021150002</property>
+                        </object>
+                    </property>
+                    <property name="[89]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.0872499031616</property>
+                            <property name="y" type="double">206.18028826118433</property>
+                        </object>
+                    </property>
+                    <property name="[90]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.0873096456684</property>
+                            <property name="y" type="double">207.4538371270174</property>
+                        </object>
+                    </property>
+                    <property name="[91]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.0873096456684</property>
+                            <property name="y" type="double">207.4538371270174</property>
+                        </object>
+                    </property>
+                    <property name="[92]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.0839634461786</property>
+                            <property name="y" type="double">208.31912750600935</property>
+                        </object>
+                    </property>
+                    <property name="[93]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.579857326041</property>
+                            <property name="y" type="double">209.75480811771266</property>
+                        </object>
+                    </property>
+                    <property name="[103]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.3102326837569</property>
+                            <property name="y" type="double">234.02152927091373</property>
+                        </object>
+                    </property>
+                    <property name="[104]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.2784107598292</property>
+                            <property name="y" type="double">237.91143235260304</property>
+                        </object>
+                    </property>
+                    <property name="[105]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1986779033966</property>
+                            <property name="y" type="double">241.48020964677005</property>
+                        </object>
+                    </property>
+                    <property name="[106]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1986779033966</property>
+                            <property name="y" type="double">241.48020964677005</property>
+                        </object>
+                    </property>
+                    <property name="[107]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.6737611188773</property>
+                            <property name="y" type="double">242.22587148860586</property>
+                        </object>
+                    </property>
+                    <property name="[108]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.552769328875</property>
+                            <property name="y" type="double">243.98765821661456</property>
+                        </object>
+                    </property>
+                    <property name="[109]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.6518508742826</property>
+                            <property name="y" type="double">248.3697532445185</property>
+                        </object>
+                    </property>
+                    <property name="[110]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.4622367920723</property>
+                            <property name="y" type="double">251.58539258178044</property>
+                        </object>
+                    </property>
+                    <property name="[111]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.4622367920723</property>
+                            <property name="y" type="double">251.58539258178044</property>
+                        </object>
+                    </property>
+                    <property name="[112]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.7786621221381</property>
+                            <property name="y" type="double">254.86202317676015</property>
+                        </object>
+                    </property>
+                    <property name="[113]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.5556558464993</property>
+                            <property name="y" type="double">256.7056178381308</property>
+                        </object>
+                    </property>
+                    <property name="[114]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.0472162161022</property>
+                            <property name="y" type="double">261.4242327794653</property>
+                        </object>
+                    </property>
+                    <property name="[115]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.3925605549376</property>
+                            <property name="y" type="double">265.2323324531371</property>
+                        </object>
+                    </property>
+                    <property name="[116]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.3925605549376</property>
+                            <property name="y" type="double">265.2323324531371</property>
+                        </object>
+                    </property>
+                    <property name="[117]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.6580788357322</property>
+                            <property name="y" type="double">267.9672173752596</property>
+                        </object>
+                    </property>
+                    <property name="[118]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.5970970063041</property>
+                            <property name="y" type="double">268.4003025132892</property>
+                        </object>
+                    </property>
+                    <property name="[119]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.5588229473001</property>
+                            <property name="y" type="double">270.43641442179046</property>
+                        </object>
+                    </property>
+                    <property name="[120]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.059880400522</property>
+                            <property name="y" type="double">273.3461265252692</property>
+                        </object>
+                    </property>
+                    <property name="[121]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.059880400522</property>
+                            <property name="y" type="double">273.3461265252692</property>
+                        </object>
+                    </property>
+                    <property name="[122]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">612.3735444050318</property>
+                            <property name="y" type="double">277.12035713155865</property>
+                        </object>
+                    </property>
+                    <property name="[123]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.8415039680733</property>
+                            <property name="y" type="double">281.2166307896749</property>
+                        </object>
+                    </property>
+                    <property name="[124]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.8744637784736</property>
+                            <property name="y" type="double">283.9080103984025</property>
+                        </object>
+                    </property>
+                    <property name="[125]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.4984532584011</property>
+                            <property name="y" type="double">286.480780488381</property>
+                        </object>
+                    </property>
+                    <property name="[126]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.4983478173357</property>
+                            <property name="y" type="double">286.4808988305101</property>
+                        </object>
+                    </property>
+                    <property name="[127]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.6999438764168</property>
+                            <property name="y" type="double">288.19956163302766</property>
+                        </object>
+                    </property>
+                    <property name="[128]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.0887281147956</property>
+                            <property name="y" type="double">292.68256110910784</property>
+                        </object>
+                    </property>
+                    <property name="[142]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">613.1317832894074</property>
+                            <property name="y" type="double">318.6238604841207</property>
+                        </object>
+                    </property>
+                    <property name="[143]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">612.5652140606527</property>
+                            <property name="y" type="double">321.1400547269285</property>
+                        </object>
+                    </property>
+                    <property name="[144]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.4120312708126</property>
+                            <property name="y" type="double">324.5659652192825</property>
+                        </object>
+                    </property>
+                    <property name="[145]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">612.0178974321648</property>
+                            <property name="y" type="double">326.4561107989284</property>
+                        </object>
+                    </property>
+                    <property name="[146]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">612.0178974321648</property>
+                            <property name="y" type="double">326.4561107989284</property>
+                        </object>
+                    </property>
+                    <property name="[147]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.5387851547257</property>
+                            <property name="y" type="double">327.27966742774834</property>
+                        </object>
+                    </property>
+                    <property name="[148]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.2600086403828</property>
+                            <property name="y" type="double">328.34226494714625</property>
+                        </object>
+                    </property>
+                    <property name="[149]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1333167355418</property>
+                            <property name="y" type="double">331.5346139107987</property>
+                        </object>
+                    </property>
+                    <property name="[150]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1833461906317</property>
+                            <property name="y" type="double">334.65171149986327</property>
+                        </object>
+                    </property>
+                    <property name="[151]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1833461906317</property>
+                            <property name="y" type="double">334.65171149986327</property>
+                        </object>
+                    </property>
+                    <property name="[152]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.2843227405007</property>
+                            <property name="y" type="double">338.0293871786527</property>
+                        </object>
+                    </property>
+                    <property name="[153]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.8102748819332</property>
+                            <property name="y" type="double">341.0709300122994</property>
+                        </object>
+                    </property>
+                    <property name="[154]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.158784139476</property>
+                            <property name="y" type="double">343.98924711380215</property>
+                        </object>
+                    </property>
+                    <property name="[155]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.4993785944858</property>
+                            <property name="y" type="double">346.7512262285045</property>
+                        </object>
+                    </property>
+                    <property name="[156]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.4993785944858</property>
+                            <property name="y" type="double">346.7512262285045</property>
+                        </object>
+                    </property>
+                    <property name="[157]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.5869625589536</property>
+                            <property name="y" type="double">347.82174218849235</property>
+                        </object>
+                    </property>
+                    <property name="[158]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.4181952570225</property>
+                            <property name="y" type="double">350.01968539634703</property>
+                        </object>
+                    </property>
+                    <property name="[159]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.0711191096939</property>
+                            <property name="y" type="double">352.62726151271397</property>
+                        </object>
+                    </property>
+                    <property name="[160]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.1467935807639</property>
+                            <property name="y" type="double">356.22200613568964</property>
+                        </object>
+                    </property>
+                    <property name="[161]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.1467935807639</property>
+                            <property name="y" type="double">356.22200613568964</property>
+                        </object>
+                    </property>
+                    <property name="[162]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.0211239933974</property>
+                            <property name="y" type="double">359.31889931451974</property>
+                        </object>
+                    </property>
+                    <property name="[163]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.5077379620907</property>
+                            <property name="y" type="double">362.65576764018346</property>
+                        </object>
+                    </property>
+                    <property name="[164]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.7097347025001</property>
+                            <property name="y" type="double">363.78750838791694</property>
+                        </object>
+                    </property>
+                    <property name="[165]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.255991835895</property>
+                            <property name="y" type="double">367.0564128358819</property>
+                        </object>
+                    </property>
+                    <property name="[166]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.255991835895</property>
+                            <property name="y" type="double">367.0564128358819</property>
+                        </object>
+                    </property>
+                    <property name="[167]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.7074983893223</property>
+                            <property name="y" type="double">370.99334976659924</property>
+                        </object>
+                    </property>
+                    <property name="[168]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.984751585228</property>
+                            <property name="y" type="double">374.2781372144511</property>
+                        </object>
+                    </property>
+                    <property name="[169]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.2510960539182</property>
+                            <property name="y" type="double">375.63339713420146</property>
+                        </object>
+                    </property>
+                    <property name="[170]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1995540598704</property>
+                            <property name="y" type="double">376.4739478195159</property>
+                        </object>
+                    </property>
+                    <property name="[171]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1995540598704</property>
+                            <property name="y" type="double">376.4739478195159</property>
+                        </object>
+                    </property>
+                    <property name="[180]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.7074231976982</property>
+                            <property name="y" type="double">402.3649382451661</property>
+                        </object>
+                    </property>
+                    <property name="[181]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.7074231976982</property>
+                            <property name="y" type="double">402.3649382451661</property>
+                        </object>
+                    </property>
+                    <property name="[182]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.2253624743205</property>
+                            <property name="y" type="double">402.95954991263847</property>
+                        </object>
+                    </property>
+                    <property name="[183]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.6201246860156</property>
+                            <property name="y" type="double">404.7816182191084</property>
+                        </object>
+                    </property>
+                    <property name="[184]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.0854567163547</property>
+                            <property name="y" type="double">407.9664110987907</property>
+                        </object>
+                    </property>
+                    <property name="[185]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.3370402933034</property>
+                            <property name="y" type="double">411.84337390166246</property>
+                        </object>
+                    </property>
+                    <property name="[186]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.3370402933034</property>
+                            <property name="y" type="double">411.84337390166246</property>
+                        </object>
+                    </property>
+                    <property name="[187]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.098227234682</property>
+                            <property name="y" type="double">415.5314987903854</property>
+                        </object>
+                    </property>
+                    <property name="[188]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.4578168565293</property>
+                            <property name="y" type="double">418.22375605328125</property>
+                        </object>
+                    </property>
+                    <property name="[189]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.5094878269354</property>
+                            <property name="y" type="double">421.26860262350147</property>
+                        </object>
+                    </property>
+                    <property name="[190]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.8862931006067</property>
+                            <property name="y" type="double">423.17032959511175</property>
+                        </object>
+                    </property>
+                    <property name="[191]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.8862931006067</property>
+                            <property name="y" type="double">423.17032959511175</property>
+                        </object>
+                    </property>
+                    <property name="[192]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.5828016072451</property>
+                            <property name="y" type="double">425.08637281908693</property>
+                        </object>
+                    </property>
+                    <property name="[193]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">604.4818939083256</property>
+                            <property name="y" type="double">426.3988544286128</property>
+                        </object>
+                    </property>
+                    <property name="[194]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.684490755554</property>
+                            <property name="y" type="double">429.6570731445092</property>
+                        </object>
+                    </property>
+                    <property name="[195]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">600.5769923895355</property>
+                            <property name="y" type="double">433.5826797120955</property>
+                        </object>
+                    </property>
+                    <property name="[196]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">600.5769923895355</property>
+                            <property name="y" type="double">433.5826797120955</property>
+                        </object>
+                    </property>
+                    <property name="[197]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">600.7285236958605</property>
+                            <property name="y" type="double">435.8053379622438</property>
+                        </object>
+                    </property>
+                    <property name="[198]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">600.8984808236513</property>
+                            <property name="y" type="double">437.64199186809856</property>
+                        </object>
+                    </property>
+                    <property name="[199]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">601.5487085186817</property>
+                            <property name="y" type="double">441.07760368044416</property>
+                        </object>
+                    </property>
+                    <property name="[200]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">602.0372940987132</property>
+                            <property name="y" type="double">444.82055631344133</property>
+                        </object>
+                    </property>
+                    <property name="[201]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">602.0372940987132</property>
+                            <property name="y" type="double">444.82055631344133</property>
+                        </object>
+                    </property>
+                    <property name="[202]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">603.8970742570997</property>
+                            <property name="y" type="double">447.2290384787321</property>
+                        </object>
+                    </property>
+                    <property name="[203]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.6436495426917</property>
+                            <property name="y" type="double">449.03446875325494</property>
+                        </object>
+                    </property>
+                    <property name="[204]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.7700356354138</property>
+                            <property name="y" type="double">450.3439970651886</property>
+                        </object>
+                    </property>
+                    <property name="[205]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.8571580420175</property>
+                            <property name="y" type="double">453.7085651426976</property>
+                        </object>
+                    </property>
+                    <property name="[206]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.8571580420175</property>
+                            <property name="y" type="double">453.7085651426976</property>
+                        </object>
+                    </property>
+                    <property name="[207]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.2906859106912</property>
+                            <property name="y" type="double">456.6490482325682</property>
+                        </object>
+                    </property>
+                    <property name="[208]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.4566550418997</property>
+                            <property name="y" type="double">459.918600105123</property>
+                        </object>
+                    </property>
+                    <property name="[209]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.782082249426</property>
+                            <property name="y" type="double">462.19136307735886</property>
+                        </object>
+                    </property>
+                    <property name="[220]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.0419325582557</property>
+                            <property name="y" type="double">484.8296222872397</property>
+                        </object>
+                    </property>
+                    <property name="[221]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.0419325582557</property>
+                            <property name="y" type="double">484.8296222872397</property>
+                        </object>
+                    </property>
+                    <property name="[222]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.3236741835655</property>
+                            <property name="y" type="double">487.24360223537826</property>
+                        </object>
+                    </property>
+                    <property name="[223]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.0720621096847</property>
+                            <property name="y" type="double">490.3279438261767</property>
+                        </object>
+                    </property>
+                    <property name="[224]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.247813111994</property>
+                            <property name="y" type="double">492.24414341667614</property>
+                        </object>
+                    </property>
+                    <property name="[225]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.4917621836428</property>
+                            <property name="y" type="double">494.8460782567424</property>
+                        </object>
+                    </property>
+                    <property name="[226]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.4917621836428</property>
+                            <property name="y" type="double">494.8460782567424</property>
+                        </object>
+                    </property>
+                    <property name="[227]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.5682998413773</property>
+                            <property name="y" type="double">497.43798131010783</property>
+                        </object>
+                    </property>
+                    <property name="[228]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.6243276000747</property>
+                            <property name="y" type="double">500.01769268105204</property>
+                        </object>
+                    </property>
+                    <property name="[229]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1979219529306</property>
+                            <property name="y" type="double">501.32006024472736</property>
+                        </object>
+                    </property>
+                    <property name="[230]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.7638371941587</property>
+                            <property name="y" type="double">504.0708035192004</property>
+                        </object>
+                    </property>
+                    <property name="[231]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.7638371941587</property>
+                            <property name="y" type="double">504.0708035192004</property>
+                        </object>
+                    </property>
+                    <property name="[232]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.7590320277181</property>
+                            <property name="y" type="double">507.82271937858513</property>
+                        </object>
+                    </property>
+                    <property name="[233]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.7475344699611</property>
+                            <property name="y" type="double">510.7772154304992</property>
+                        </object>
+                    </property>
+                    <property name="[234]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.5261334914599</property>
+                            <property name="y" type="double">511.2468156725204</property>
+                        </object>
+                    </property>
+                    <property name="[235]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.3621687579214</property>
+                            <property name="y" type="double">512.7215847597492</property>
+                        </object>
+                    </property>
+                    <property name="[236]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.3621687579214</property>
+                            <property name="y" type="double">512.7215847597492</property>
+                        </object>
+                    </property>
+                    <property name="[237]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">611.1110681298483</property>
+                            <property name="y" type="double">516.0428207596696</property>
+                        </object>
+                    </property>
+                    <property name="[238]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.1901203605438</property>
+                            <property name="y" type="double">520.2556162092942</property>
+                        </object>
+                    </property>
+                    <property name="[239]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.3121250628498</property>
+                            <property name="y" type="double">521.5605605604313</property>
+                        </object>
+                    </property>
+                    <property name="[240]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.0925292099936</property>
+                            <property name="y" type="double">524.3292501344513</property>
+                        </object>
+                    </property>
+                    <property name="[241]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.0925292099936</property>
+                            <property name="y" type="double">524.3292501344513</property>
+                        </object>
+                    </property>
+                    <property name="[242]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.8451876817464</property>
+                            <property name="y" type="double">529.0490320721956</property>
+                        </object>
+                    </property>
+                    <property name="[243]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.6709268658344</property>
+                            <property name="y" type="double">531.9902935481302</property>
+                        </object>
+                    </property>
+                    <property name="[244]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.5722461815709</property>
+                            <property name="y" type="double">534.5247924091279</property>
+                        </object>
+                    </property>
+                    <property name="[245]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.8068878479622</property>
+                            <property name="y" type="double">537.8755915675774</property>
+                        </object>
+                    </property>
+                    <property name="[246]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.8066025461588</property>
+                            <property name="y" type="double">537.8655142400783</property>
+                        </object>
+                    </property>
+                    <property name="[247]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.058761513884</property>
+                            <property name="y" type="double">539.7813438463262</property>
+                        </object>
+                    </property>
+                    <property name="[248]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.6648894850841</property>
+                            <property name="y" type="double">543.8111490124212</property>
+                        </object>
+                    </property>
+                    <property name="[249]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.4025611431917</property>
+                            <property name="y" type="double">547.3687760537003</property>
+                        </object>
+                    </property>
+                    <property name="[263]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.3338221290895</property>
+                            <property name="y" type="double">571.5758485579483</property>
+                        </object>
+                    </property>
+                    <property name="[264]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.001346560731</property>
+                            <property name="y" type="double">574.6042024183092</property>
+                        </object>
+                    </property>
+                    <property name="[265]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.166259460103</property>
+                            <property name="y" type="double">576.7090541703235</property>
+                        </object>
+                    </property>
+                    <property name="[266]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.166259460103</property>
+                            <property name="y" type="double">576.7090541703235</property>
+                        </object>
+                    </property>
+                    <property name="[267]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.9985860691604</property>
+                            <property name="y" type="double">579.0712109487082</property>
+                        </object>
+                    </property>
+                    <property name="[268]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.2205281647399</property>
+                            <property name="y" type="double">581.2271506081149</property>
+                        </object>
+                    </property>
+                    <property name="[269]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">605.3845231336824</property>
+                            <property name="y" type="double">584.4025791896695</property>
+                        </object>
+                    </property>
+                    <property name="[270]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.2708782610767</property>
+                            <property name="y" type="double">586.655256507257</property>
+                        </object>
+                    </property>
+                    <property name="[271]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.2708782610767</property>
+                            <property name="y" type="double">586.655256507257</property>
+                        </object>
+                    </property>
+                    <property name="[272]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.982309929894</property>
+                            <property name="y" type="double">588.2760287547216</property>
+                        </object>
+                    </property>
+                    <property name="[273]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">606.5435922838063</property>
+                            <property name="y" type="double">590.8326285970521</property>
+                        </object>
+                    </property>
+                    <property name="[274]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.8596765067789</property>
+                            <property name="y" type="double">594.1788632152485</property>
+                        </object>
+                    </property>
+                    <property name="[275]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.2860259566705</property>
+                            <property name="y" type="double">597.5127956158002</property>
+                        </object>
+                    </property>
+                    <property name="[276]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.2860259566705</property>
+                            <property name="y" type="double">597.5127956158002</property>
+                        </object>
+                    </property>
+                    <property name="[277]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.6789788728744</property>
+                            <property name="y" type="double">601.2547479383911</property>
+                        </object>
+                    </property>
+                    <property name="[278]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.1060411356772</property>
+                            <property name="y" type="double">604.335279701893</property>
+                        </object>
+                    </property>
+                    <property name="[279]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.4544244469002</property>
+                            <property name="y" type="double">605.0551799203344</property>
+                        </object>
+                    </property>
+                    <property name="[280]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.5916134543193</property>
+                            <property name="y" type="double">608.5987443822593</property>
+                        </object>
+                    </property>
+                    <property name="[281]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.5916134543193</property>
+                            <property name="y" type="double">608.5987443822593</property>
+                        </object>
+                    </property>
+                    <property name="[282]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.3602585712237</property>
+                            <property name="y" type="double">611.0159279332667</property>
+                        </object>
+                    </property>
+                    <property name="[283]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.929928475673</property>
+                            <property name="y" type="double">615.2833943390374</property>
+                        </object>
+                    </property>
+                    <property name="[284]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.8369879672457</property>
+                            <property name="y" type="double">616.8176608262131</property>
+                        </object>
+                    </property>
+                    <property name="[285]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.9728482656666</property>
+                            <property name="y" type="double">619.7981622487372</property>
+                        </object>
+                    </property>
+                    <property name="[286]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.972901640863</property>
+                            <property name="y" type="double">619.7980283441374</property>
+                        </object>
+                    </property>
+                    <property name="[287]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.9352678095098</property>
+                            <property name="y" type="double">622.0574027292588</property>
+                        </object>
+                    </property>
+                    <property name="[288]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">610.6256936412886</property>
+                            <property name="y" type="double">624.7693198364481</property>
+                        </object>
+                    </property>
+                    <property name="[289]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">609.9332715188373</property>
+                            <property name="y" type="double">626.436361955594</property>
+                        </object>
+                    </property>
+                    <property name="[290]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.9282749021066</property>
+                            <property name="y" type="double">629.1401817858128</property>
+                        </object>
+                    </property>
+                    <property name="[291]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.9282749021066</property>
+                            <property name="y" type="double">629.1401817858128</property>
+                        </object>
+                    </property>
+                    <property name="[292]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">608.8864958194875</property>
+                            <property name="y" type="double">631.2536166701874</property>
+                        </object>
+                    </property>
+                    <property name="[300]" type="object">
+                        <object class="org.opensourcephysics.cabrillo.tracker.PointMass$FrameData">
+                            <property name="x" type="double">607.7919502688358</property>
+                            <property name="y" type="double">653.0865247800886</property>
+                        </object>
+                    </property>
+                </property>
+            </object>
+        </property>
+    </property>
+    <property name="selectedtrack" type="string">油滴 2</property>
+    <property name="dividers" type="array" class="[D">
+        <property name="array" type="string">{0.63,0.53,1.0,0.0}</property>
+    </property>
+    <property name="selected_view_types" type="array" class="[I">
+        <property name="array" type="string">{0,1,2,3}</property>
+    </property>
+    <property name="toolbar" type="object">
+        <object class="org.opensourcephysics.cabrillo.tracker.TToolBar">
+            <property name="trace" type="boolean">false</property>
+            <property name="position" type="boolean">true</property>
+            <property name="velocity" type="boolean">false</property>
+            <property name="acceleration" type="boolean">false</property>
+            <property name="labels" type="boolean">false</property>
+            <property name="multiply_by_mass" type="boolean">false</property>
+            <property name="trail_length" type="int">1</property>
+            <property name="stretch" type="int">1</property>
+            <property name="stretch_acceleration" type="int">1</property>
+        </object>
+    </property>
+</object>
