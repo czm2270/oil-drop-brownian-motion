@@ -41,8 +41,27 @@ def pooled_width(sequences):
     df=sum(len(v)-1 for v in sequences)
     return np.sqrt(sum((len(v)-1)*np.var(v,ddof=1) for v in sequences)/df)
 
+def all_start_ratios(tracks):
+    """表5：每段取全部起点，各段分别减去均值，再按自由度合并。"""
+    rows = []
+    for d in range(1, 4):
+        clips = [tracks[d, c] for c in range(1, 5)]
+
+        def ratio(segments):
+            widths = [pooled_width([x[k:] - x[:-k] for x in segments]) for k in (5, 20)]
+            return widths[1] / widths[0]
+
+        row = {"drop": d, "pooled_ratio_2_05": ratio(clips)}
+        for i, x in enumerate(clips):
+            row[f"only_clip_{i + 1}"] = ratio([x])
+            row[f"omit_clip_{i + 1}"] = ratio(clips[:i] + clips[i + 1:])
+        rows.append(row)
+    return write(rows, "全部起点宽度比.csv")
+
+
 def analyse():
     tracks=check_and_load()
+    all_start_ratios(tracks)
     ms=[];fits=[];samples=[];summary=[]
     for (d,c),x in tracks.items():
         current=[]
@@ -145,10 +164,12 @@ def plot(data):
     fig.savefig(DATA/"图5_重复录像与起点敏感性.png",dpi=210,bbox_inches="tight");plt.close(fig)
 
 def oil_drop_physics(fits=None, *, x_um_per_px=1600 / 672, y_um_per_px=1600 / 672,
-                     temperature_K=298.15, oil_density=981.0, air_density=1.20,
-                     viscosity=1.83e-5, gravity=9.79, pressure_Pa=1.013e5,
+                     temperature_K=296.45, oil_density=979.0, air_density=1.20,
+                     viscosity=1.83e-5, gravity=9.794, pressure_Pa=101325,
                      slip_b_N_per_m=0.00823):
-    """从逐段扩散拟合和下落轨迹计算物理量。温度为假设值，横向沿用纵向标尺。
+    """从逐段扩散拟合和下落轨迹计算物理量。横向沿用纵向标尺。
+
+    实验温度为23.3°C，气压用仪器设定值760mmHg。
 
     主结果扣除浮力，并在终端下落和热扩散两处使用相同的滑移修正。
     函数可单独调用；默认读取各段扩散拟合.csv，并返回写入的三行数据。
@@ -178,7 +199,7 @@ def oil_drop_physics(fits=None, *, x_um_per_px=1600 / 672, y_um_per_px=1600 / 67
         kbt_corrected = 6 * np.pi * viscosity * r_corrected * d_um * 1e-12 / slip_factor
         rows.append(dict(drop=drop, n_brownian_clips=len(group), n_fall_points=len(g),
                          x_um_per_px=x_um_per_px, y_um_per_px=y_um_per_px,
-                         T_assumed_K=temperature_K, rho_oil_kg_m3=oil_density,
+                         temperature_K=temperature_K, rho_oil_kg_m3=oil_density,
                          rho_air_kg_m3=air_density, eta_Pa_s=viscosity, g_m_s2=gravity,
                          p_Pa=pressure_Pa, b_N_m=slip_b_N_per_m,
                          D_px2_s=d_px, D_between_clips_sd_px2_s=d_sd_px,
@@ -246,8 +267,13 @@ if __name__=="__main__":
     result = analyse()
     plot(result)
     physics = oil_drop_physics(result[1])
+    kb = physics.kB_slip_J_K
+    # 第9.1节：先求各滴四段录像的标准误，再合成三滴均值的重复性标准不确定度。
+    se = kb * physics.D_between_clips_sd_um2_s / physics.D_um2_s / np.sqrt(physics.n_brownian_clips)
+    u = np.linalg.norm(se) / len(kb)
+    print(f"kB=({kb.mean()*1e23:.3f}±{u*1e23:.3f})×10⁻²³J/K（录像间重复性）")
+    print(f"相对定义值偏差：{kb.mean()/1.380649e-23 - 1:.1%}")
     if find_spec("av") and any((DATA.parent / "Tracker工程").rglob("油滴1自由下落.mov")):
         plot_scale_and_fall(physics)
     else:
         print("数表已更新。重画图6需 PyAV 和 Tracker工程中的油滴1自由下落.mov。")
-
