@@ -46,7 +46,7 @@ def measure(x,keep):
         w=np.sqrt([experiment.pooled(clips,k) for k in lags])
         ratio=w[-1]/w[0]
         print('表3',d,*w[[0,5,-1]],ratio)
-        print('表4',d,sum(len(a)-1 for a in clips),sum((~m).sum() for m in keep_d),
+        print('录像采样检查',d,sum(len(a)-1 for a in clips),sum((~m).sum() for m in keep_d),
               ratio,experiment.ratio(clips,keep_d))
         curves.append(w)
         ratios.append(ratio)
@@ -58,7 +58,7 @@ def measure(x,keep):
         pairs=sum(np.count_nonzero(m[k:] & m[:-k]) for m in keep_d)
         pred=v5+(v20-v5)*(k-5)/15
         v=experiment.pooled(clips,k,keep_d)
-        print('表5',k/10,pairs,pred,v,pred-v)
+        print('表4',k/10,pairs,pred,v,pred-v)
     return lags/10,curves,min(ratios)
 def widths(folder,lag,curves):
     fig,axes=plt.subplots(1,3,figsize=(8.6,2.97),sharey=True)
@@ -79,24 +79,34 @@ def widths(folder,lag,curves):
                ncol=2,loc='upper center',bbox_to_anchor=(.53,1.027),frameon=False,
                handlelength=2.0,columnspacing=1.8,handletextpad=.48)
     save(fig,folder/'图4_位移宽度.png')
-def brightness(folder,rows):
-    v=[r for r in rows if r['drop']=='3' and r['clip']=='4'][:30]
-    later=np.array([int(r['later_frame']) for r in v])
-    percent=100*np.array([float(r['changed_Y_fraction']) for r in v])
-    near=percent<10
-    fig,ax=plt.subplots(figsize=(8.6,2.55))
-    fig.subplots_adjust(left=.098,right=.981,top=.92,bottom=.30)
-    ax.set(ylim=(-4,102),xlim=(.45,30.55),xticks=[2,7,12,17,22,27,30],
-           ylabel='变化像素占比',yticks=[0,25,50,75,100],xlabel='相邻两帧中后一帧的帧号')
-    ax.yaxis.set_major_formatter(FuncFormatter(lambda y,i:f'{y:g}%'))
-    ax.grid(axis='y',color=GRID,lw=.6)
-    ax.plot(later,percent,color='#8098A3',linewidth=1.25,zorder=2)
-    ax.axhline(10,ls='--',lw=1.35,color=ORANGE)
-    ax.scatter(later[~near],percent[~near],s=20,marker='o',color=BLUE,zorder=3)
-    ax.scatter(later[near],percent[near],s=38,marker='D',color=ORANGE,zorder=4)
-    ax.text(29.95,16,'10%',color=ORANGE,ha='right',va='bottom',fontsize=10.3)
-    ax.tick_params(axis='x',length=3,pad=3)
-    save(fig,folder/'图5_相邻帧亮度.png')
+def location_model(folder,clips,masks):
+    # 只用0.5s和2s求直线，短时距不参与拟合。
+    lags=np.array([2,3,4,5,20])
+    v=np.array([experiment.pooled(clips,int(k),masks) for k in lags])
+    t=lags/10
+    slope=(v[-1]-v[-2])/1.5
+    offset=v[-2]-.5*slope
+    print('模型斜率、截距、两端定位项占比',slope,offset,offset/v[-2:])
+    fig,(ax,bx)=plt.subplots(1,2,figsize=(8.6,2.55))
+    fig.subplots_adjust(left=.083,right=.984,top=.832,bottom=.247,wspace=.24)
+    for a in [ax,bx]:
+        a.set_xlabel('时距(s)',labelpad=2)
+        a.tick_params(length=3,pad=3)
+        a.grid(axis='y',linewidth=.65,color=GRID)
+    ax.set_title('由0.5s和2s确定直线',fontsize=11.5,pad=6)
+    ax.set_ylabel('水平位移方差(px²)',labelpad=4)
+    ax.set(xlim=(-.03,2.07),ylim=(0,12.9),xticks=[0,.5,1,1.5,2],yticks=[0,3,6,9,12])
+    ax.plot([0,.5],[offset,v[-2]],ls='--',color=ORANGE,lw=1.7)
+    ax.plot(t[-2:],v[-2:],color=ORANGE,lw=1.7,marker='o',ms=5)
+    ax.text(.045,10.6,f'截距{offset:.3f}px²',color=INK,fontsize=10.5)
+    ax.text(.045,8.55,f'斜率{slope:.3f}px²/s',color=INK,fontsize=10.5)
+    bx.set_title('短时距的预测与实测',fontsize=11.5,pad=6)
+    bx.set(xlim=(.16,.54),ylim=(1,4.1),xticks=[.2,.3,.4,.5],yticks=[1,2,3,4])
+    bx.plot(t[:4],slope*t[:4]+offset,ls='--',lw=1.8,color=ORANGE,marker='o',ms=4.2)
+    bx.plot(t[:4],v[:4],lw=1.8,color=BLUE,marker='o',ms=4.2)
+    bx.text(.185,2.49,'预测',color=ORANGE,fontsize=10.5)
+    bx.text(.309,1.54,'实测',color=BLUE,fontsize=10.5)
+    save(fig,folder/'图5_定位误差模型.png')
 def histogram(folder,low,cut):
     # 实测值作为分组边界，按(x-0.01,x]计数，实测值左侧的面积与模拟频率对应。
     step=.01
@@ -139,8 +149,12 @@ def main():
     keep=experiment.screen(DATA,None,x,changes)
     lag,curves,cut=measure(x,keep)
     widths(opt.output,lag,curves)
-    brightness(opt.output,experiment.rows(changes))
-    low=experiment.simulation(keep,50000,False).min(axis=1)
+    location_model(opt.output,[x[3,c] for c in range(1,5)],[keep[3,c] for c in range(1,5)])
+    trials=experiment.simulation(keep,50000,False)
+    low=trials.min(axis=1)
+    for label,values in [('预先指定3号',trials[:,2]),('三滴中选最低',low)]:
+        n=np.count_nonzero(values<=cut)
+        print('表5',label,n,len(values),f'{n/len(values):.2%}')
     histogram(opt.output,low,cut)
 if __name__=='__main__':
     main()
