@@ -2,6 +2,8 @@
 
 南方科技大学基础物理实验 · G5组 · 2026年12月4日
 
+[答辩演示（五步，约1分钟）](https://czm2270.github.io/oil-drop-brownian-motion/?demo=1) · [自由探索](https://czm2270.github.io/oil-drop-brownian-motion/) · [下载离线版](https://github.com/czm2270/oil-drop-brownian-motion/raw/main/docs/index.html)
+
 [预览报告（PDF，17页）](油滴水平位移的分布与时间尺度.pdf) · [下载可编辑的Word报告](油滴水平位移的分布与时间尺度.docx) · [阅读与复算说明](阅读与复算说明.txt)
 
 [答辩PPT（13页）](答辩/G5组_布朗运动答辩.pptx) · [逐页讲解与答辩问答（Word，3页）](答辩/G5组_布朗运动答辩问答.docx)
