@@ -41,7 +41,9 @@
 
 从仓库首页选择 **Code → Download ZIP** 并解压。把群内的原始压缩包或[原始录像](https://github.com/czm2270/oil-drop-brownian-motion/releases/download/v1.0/brownian-videos.7z)解压到 `Tracker工程`，让同名的 `.mov` 和 `.trk` 放在一起。第一次使用Tracker可参照[1号油滴第1段示例](Tracker入门/油滴1第一段.md)。
 
-仓库已包含[悬浮坐标](数据与图/Tracker布朗轨迹.csv)和[下落坐标](数据与图/Tracker下落轨迹.csv)。在仓库根目录运行以下命令。
+仓库已包含[悬浮坐标](数据与图/Tracker布朗轨迹.csv)和[下落坐标](数据与图/Tracker下落轨迹.csv)。[原片定位与标尺核查](数据与图/原片定位)保留图像坐标、15段录像的刻度读数和各区间的下落速度。计算时使用上面的两份Tracker坐标表。
+
+在仓库根目录运行以下命令。
 
 ```sh
 python -m pip install -r requirements.txt
