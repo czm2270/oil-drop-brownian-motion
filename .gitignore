@@ -8,3 +8,5 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 .venv/
+/答辩可视化/assets/
+/图表复算/
